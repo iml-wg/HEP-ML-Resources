@@ -67,6 +67,7 @@ Listing of useful (mostly) public learning resources for machine learning applic
 - [Introduction to Deep Learning with Keras Tutorial](https://gist.github.com/lukedeo/0654e7310432d6d435126c556b863907), by [Luke de Oliveira](https://ldo.io/)
 
 - [Introduction to Deep Learning with Keras Tutorial](https://indico.cern.ch/event/487416/contributions/2174907/) - [2nd Developers@CERN Forum](https://indico.cern.ch/event/487416/timetable/), by [Michela Paganini](http://mickypaganini.github.io)
+- [TutorialSearch](https://tutorialsearch.io/browse/ai-machine-learning/cloud-ai-ml) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
 
 ### Schools
 
